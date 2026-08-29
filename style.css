@@ -88,3 +88,13 @@ a{
     align-items: center;
     text-align: center;
 }
+
+.quoteText{
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quoteHead{
+    font-weight: 900;
+}
