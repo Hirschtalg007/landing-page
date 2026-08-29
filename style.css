@@ -61,3 +61,30 @@ a{
     display: flex;
     align-items: center;
 }
+
+.info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.infoHeader{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.boxenGesamt{
+    display: flex;
+    color: #1F2937;
+}
+
+.bild1,
+.bild2,
+.bild3,
+.bild4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
