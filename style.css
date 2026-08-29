@@ -98,3 +98,21 @@ a{
 .quoteHead{
     font-weight: 900;
 }
+
+.action{
+    display: flex;
+    color: #E5E7EB; 
+    justify-content: center;
+}
+
+.actionLinks{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #E5E7EB;
+}
