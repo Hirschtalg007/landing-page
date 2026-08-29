@@ -12,6 +12,12 @@ body{
     background-color: #E5E7EB;
 }
 
+button{
+   color: #E5E7EB; 
+   border-radius: 8px;
+}
+
+button,
 .action{
     background-color: #3882f6;
 }
@@ -36,5 +42,22 @@ a{
 .header{
     display: flex;
     justify-content: space-between;
+    align-items: center;
+}
+
+.heroHeader{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.heroText,
+.heroRechteSeite{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.hero{
+    display: flex;
     align-items: center;
 }
