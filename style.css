@@ -1,15 +1,12 @@
 body{
     font-family: "Roboto", sans-serif;
+    height: 100vh;
 }
 
 .header,
 .hero,
 .footer {
     background-color: #1F2937;
-}
-
-.quote{
-    background-color: #E5E7EB;
 }
 
 button{
@@ -74,12 +71,14 @@ a{
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
+    padding: 30px;
 }
 
 .boxenGesamt{
     display: flex;
     color: #1F2937;
     gap: 70px;
+    margin-bottom: 80px;
 }
 
 .box{
@@ -107,14 +106,28 @@ a{
     width: 150px;
 }
 
+.quoteGesamt{
+    background-color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    padding: 80px 0px;
+}
+
+.quote{
+    width: 900px;
+}
+
 .quoteText{
     font-size: 36px;
-    font-weight: 300;
+    font-weight:300;
     font-style: italic;
 }
 
-.quoteHead{
+.quote .quoteHead{
+    display: flex;
     font-weight: 900;
+    justify-content: flex-end;
+    padding: 0px 100px;
 }
 
 .actionGesamt{
