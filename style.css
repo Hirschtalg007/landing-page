@@ -34,7 +34,7 @@ a{
 
 .obererBereich{
     background-color: #1F2937;
-    padding: 0px 450px 70px 450px;
+    padding: 0px 430px 70px 430px;
 }
 
 .header{
@@ -57,19 +57,21 @@ a{
 
 .heroRechteSeite{
     display: flex;
-    flex-wrap: nowrap;
+    flex: 0 0 auto;
     background-color: gray;
-    padding: 60px 150px;
+    padding: 100px 130px;
 }
 
 .hero{
     display: flex;
     align-items: center;
     padding: 50px 0px;
+    gap: 50px;
 }
 
 .hero button{
     border-style: hidden;
+    margin-top: 10px;
 }
 
 .info{
@@ -125,7 +127,7 @@ a{
 }
 
 .quote{
-    width: 900px;
+    width: 800px;
 }
 
 .quoteText{
